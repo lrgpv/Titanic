@@ -1,0 +1,16 @@
+# Виртуальное окружение
+.venv/
+
+# Служебные файлы Python и Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Служебные файлы CatBoost
+catboost_info/
+
+# Данные соревнования скачиваются с Kaggle
+data/
+
+# Служебные файлы macOS
+.DS_Store
